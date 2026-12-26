@@ -1,11 +1,30 @@
-# Yogganga
+<div align="center">
+
+# 📚 Yogganga
+
+**Your manga. Your server. Your phone.**
+
+A small server follows your series and downloads new chapters from MangaDex. An app for your phone reads them, online or off.
 
 [![Android APK](https://github.com/SergioJuniorCE/Yogganga/actions/workflows/android-apk.yml/badge.svg)](https://github.com/SergioJuniorCE/Yogganga/actions/workflows/android-apk.yml)
-[![Latest release](https://img.shields.io/github/v/release/SergioJuniorCE/Yogganga?label=latest)](https://github.com/SergioJuniorCE/Yogganga/releases/latest)
-[![Nightly](https://img.shields.io/badge/nightly-download-blue)](https://github.com/SergioJuniorCE/Yogganga/releases/tag/nightly)
+[![Get the APK](https://img.shields.io/badge/download-Android%20APK-ff6740)](https://github.com/SergioJuniorCE/Yogganga/releases/tag/nightly)
+![Node 24+](https://img.shields.io/badge/Node-24%2B-5FA04E?logo=nodedotjs&logoColor=white)
+![Expo](https://img.shields.io/badge/app-Expo-17191d?logo=expo&logoColor=white)
 
-A self-hosted manga library, Arr-style in spirit: a small server owns the
-catalogue and downloads chapters, and an Expo app is the reader.
+</div>
+
+## Why it slaps
+
+- **New chapters just show up.** Follow a series and the server checks for new chapters every 6 hours.
+- **Picks up where you stopped.** Reading progress is saved per person.
+- **Reads offline.** Keep chapters on your phone.
+- **Good for friends.** Everyone has their own account and library, and each chapter is downloaded once.
+- **Stays private.** Reach it over Tailscale without opening it to the internet.
+- **Little to set up.** Node's built-in SQLite, with no build step for the server.
+
+**Want to read?** Go to [Read on your phone with Tailscale](#read-on-your-phone-with-tailscale). **Want to hack on it?** Go to [Quick start](#quick-start).
+
+## How it fits together
 
 ```
 MangaDex API
